@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Metadata -->
+  <title>KWT Mekar Lestari Kwarasan - Eduwisata Pertanian Terpadu Sleman</title>
+  <meta name="description" content="Website Resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping. Pusat informasi ketahanan pangan, integrated farming, dan reservasi eduwisata anak.">
+  <meta name="keywords" content="KWT Mekar Lestari, Lumbung Mataraman Sleman, Eduwisata Kwarasan, Pertanian Terpadu Jogja, Reservasi Eduwisata Anak.">
+  <meta name="author" content="KWT Mekar Lestari Kwarasan">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Website resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping, Sleman. Kawasan Lumbung Mataraman dan Eduwisata Pertanian & Peternakan Terpadu berbasis pemberdayaan perempuan.">
+  <meta name="keywords" content="KWT Mekar Lestari, KWT Mekar Lestari Kwarasan, Eduwisata Pertanian Sleman, Lumbung Mataraman Nogotirto, Outing Class Anak Gamping Sleman, Pertanian Terpadu Yogyakarta">
+  <meta name="author" content="KWT Mekar Lestari Kwarasan">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.io">
+
+  <!-- Open Graph (Tampilan Pratinjau saat Link Dibagikan di WhatsApp/Medsos) -->
+  <meta property="og:title" content="KWT Mekar Lestari Kwarasan - Eduwisata Pertanian Terpadu Sleman">
+  <meta property="og:description" content="Kawasan Lumbung Mataraman dan Eduwisata Pertanian & Peternakan Terpadu di Padukuhan Kwarasan, Nogotirto, Gamping, Sleman.">
+  <meta property="og:image" content="https://github.io">
+  <meta property="og:url" content="https://github.io">
+  <meta property="og:type" content="website">
+
+  <!-- Tailwind Configuration for Theme Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kwtDark: '#064e3b',     /* COLOR_PRIMARY_DARK */
+            kwtAccent: '#059669',   /* COLOR_PRIMARY_ACCENT */
+            kwtWarn: '#f59e0b',     /* COLOR_SECONDARY_WARN */
+            kwtMuted: '#f5f5f4',    /* COLOR_BACKGROUND_MUTED */
+            kwtTextDark: '#1c1917',
+            kwtTextBody: '#44403c'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Scrollbar Styling */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f5f5f4;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #059669;
+      border-radius: 5px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #064e3b;
+    }
+
+    /* Gradient overlay for cards */
+    .img-gradient-overlay {
+      background: linear-gradient(to top, rgba(6, 78, 59, 0.85) 0%, rgba(6, 78, 59, 0) 100%);
+    }
+  </style>
+
+  <!-- Style Khusus Section Sejarah (Editorial Timeline) -->
+  <style>
+    #sejarah .sejarah-timeline {
+      position: relative;
+    }
+
+    #sejarah .sejarah-timeline::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 15px;
+      bottom: 25px;
+      width: 2px;
+      background: #91aa7b;
+    }
+
+    #sejarah .sejarah-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.05fr 1.35fr;
+      gap: 36px;
+      align-items: start;
+      padding: 30px 0 45px 75px;
+      border-bottom: 1px solid #e7ebdf;
+    }
+
+    #sejarah .sejarah-item:last-child {
+      border-bottom: none;
+    }
+
+    #sejarah .sejarah-item::before {
+      content: "";
+      position: absolute;
+      left: 13px;
+      top: 35px;
+      width: 18px;
+      height: 18px;
+      background: #648b47;
+      border: 4px solid #ffffff;
+      outline: 1px solid #648b47;
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    #sejarah .sejarah-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #4d7034;
+      background: #eef5e8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    #sejarah .sejarah-year {
+      color: #254c39;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    #sejarah .sejarah-content h3 {
+      font-size: 21px;
+      color: #244b38;
+      line-height: 1.35;
+      margin-bottom: 12px;
+      font-weight: 700;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    #sejarah .sejarah-content p {
+      color: #59665f;
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 13px;
+    }
+
+    #sejarah .sejarah-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    #sejarah .sejarah-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      align-content: start;
+    }
+
+    #sejarah .sejarah-gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      background: #eef1ec;
+    }
+
+    #sejarah .sejarah-gallery .main-image {
+      grid-column: span 2;
+      height: 245px;
+    }
+
+    #sejarah .sejarah-gallery.three-grid img:first-child {
+      grid-column: span 2;
+      height: 235px;
+    }
+
+    #sejarah .sejarah-gallery.three-grid img:not(:first-child) {
+      height: 165px;
+    }
+
+    /* FOTO 2022 + KLIPING */
+    #sejarah .chili-gallery {
+      position: relative;
+      padding-bottom: 45px;
+    }
+
+    #sejarah .chili-gallery .chili-main {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      background: #eef1ec;
+    }
+
+    #sejarah .chili-gallery .newspaper {
+      position: absolute;
+      width: 43%;
+      height: 155px;
+      object-fit: cover;
+      right: -8px;
+      bottom: 0;
+      border: 5px solid #ffffff;
+      border-radius: 9px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+      transform: rotate(4deg);
+      background: #eef1ec;
+    }
+
+    @media (max-width: 768px) {
+      #sejarah .sejarah-timeline::before {
+        left: 10px;
+      }
+
+      #sejarah .sejarah-item {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 0 35px 35px;
+      }
+
+      #sejarah .sejarah-item::before {
+        left: 1px;
+        top: 25px;
+        width: 15px;
+        height: 15px;
+      }
+
+      #sejarah .sejarah-year {
+        font-size: 29px;
+        margin-bottom: 8px;
+      }
+
+      #sejarah .sejarah-content h3 {
+        font-size: 18px;
+      }
+
+      #sejarah .sejarah-content p {
+        font-size: 15px;
+        line-height: 1.75;
+      }
+
+      #sejarah .sejarah-gallery {
+        width: 100%;
+        gap: 8px;
+      }
+
+      #sejarah .sejarah-gallery img,
+      #sejarah .sejarah-gallery.three-grid img:not(:first-child) {
+        height: 130px;
+        border-radius: 10px;
+      }
+
+      #sejarah .sejarah-gallery .main-image,
+      #sejarah .sejarah-gallery.three-grid img:first-child {
+        height: 195px;
+      }
+
+      #sejarah .chili-gallery {
+        width: 100%;
+        margin-top: 8px;
+        padding-bottom: 35px;
+        padding-right: 5px;
+      }
+
+      #sejarah .chili-gallery .chili-main {
+        height: 220px;
+      }
+
+      #sejarah .chili-gallery .newspaper {
+        width: 43%;
+        height: 115px;
+        right: 0;
+        bottom: 0;
+        border-width: 4px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      #sejarah .sejarah-content p {
+        font-size: 14px;
+      }
+
+      #sejarah .sejarah-gallery .main-image,
+      #sejarah .sejarah-gallery.three-grid img:first-child {
+        height: 165px;
+      }
+
+      #sejarah .chili-gallery .chili-main {
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-kwtMuted text-kwtTextBody font-sans antialiased overflow-x-hidden selection:bg-kwtAccent selection:text-white">
+
+  <!-- ========================================== -->
+  <!-- BAGIAN A: STICKY NAVIGATION BAR            -->
+  <!-- ========================================== -->
+  <header class="sticky top-0 z-50 bg-kwtDark text-white shadow-lg transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo & Name -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-kwtWarn rounded-lg p-1">
+          <div class="flex flex-col">
+            <span class="font-heading font-extrabold text-lg tracking-wider text-white group-hover:text-kwtWarn transition-colors">
+              KWT MEKAR LESTARI
+            </span>
+            <span class="text-xs text-emerald-200 font-medium">Padukuhan Kwarasan, Sleman</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#sejarah" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
+            Sejarah Perjalanan
+          </a>
+          <a href="#ekosistem" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
+            Ekosistem Sirkular
+          </a>
+          <a href="#reservasi" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
+            Pendaftaran Eduwisata
+          </a>
+        </nav>
+
+        <!-- Mobile Burger Menu Button -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-emerald-100 hover:text-white hover:bg-emerald-800/50 focus:outline-none focus:ring-2 focus:ring-white" aria-label="Buka Menu">
+            <i id="burger-icon" class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-emerald-950 border-t border-emerald-800/60 px-4 pt-3 pb-6 space-y-3 transition-all duration-300">
+      <a href="#sejarah" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-emerald-100 hover:bg-emerald-900 hover:text-kwtWarn transition-colors">
+        Sejarah Perjalanan
+      </a>
+      <a href="#ekosistem" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-emerald-100 hover:bg-emerald-900 hover:text-kwtWarn transition-colors">
+        Ekosistem Sirkular
+      </a>
+      <a href="#reservasi" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold bg-kwtAccent hover:bg-kwtDark text-center font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+        Pendaftaran Eduwisata
+      </a>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- BAGIAN B: SECTION 1 - HERO BANNER          -->
+  <!-- ========================================== -->
+  <section id="hero" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-gradient-to-b from-stone-100 via-emerald-50/40 to-stone-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Text Content (7 cols on Desktop) -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          
+          <!-- Badge Text -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-semibold text-xs sm:text-sm shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-kwtWarn animate-ping"></span>
+            <i class="fa-solid fa-award text-kwtWarn"></i>
+            <span>LUMBUNG MATARAMAN SLEMAN</span>
+          </div>
+
+          <!-- Headline Utama -->
+          <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-kwtTextDark tracking-tight leading-tight">
+            Bertani, Beternak & Menjaga Alam <span class="bg-gradient-to-r from-kwtDark via-kwtAccent to-emerald-600 bg-clip-text text-transparent font-extrabold inline-block"> Harmoni Ekosistem Sirkular</span>
+          </h1>
+
+          <!-- Sub-Headline Paragraph -->
+          <p class="text-base sm:text-lg text-kwtTextBody leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Kawasan Lumbung Mataraman sekaligus rintisan Eduwisata Pertanian & Peternakan Terpadu berbasis pemberdayaan perempuan di RW 09, Padukuhan Kwarasan, Nogotirto, Gamping, Sleman, D.I. Yogyakarta.
+          </p>
+
+          <!-- CTA Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+            <a href="#reservasi" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-kwtAccent hover:bg-kwtDark text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+              <span>Pendaftaran Eduwisata</span>
+            </a>
+            <a href="#sejarah" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-stone-50 text-kwtDark border-2 border-kwtDark/20 font-semibold px-7 py-4 rounded-xl shadow-sm hover:border-kwtDark transition-all">
+              <i class="fa-solid fa-book-open text-kwtAccent"></i>
+              <span>Jelajahi Kisah Kami</span>
+            </a>
+          </div>
+
+          <!-- Mini Key Metrics/Highlights -->
+          <div class="pt-8 border-t border-stone-200/80 grid grid-cols-3 gap-4 text-center lg:text-left">
+            <div>
+              <p class="text-2xl font-extrabold text-kwtDark font-heading">1.200 m²</p>
+              <p class="text-xs text-stone-500 font-medium">Lahan Integrated Farming</p>
+            </div>
+            <div>
+              <p class="text-2xl font-extrabold text-kwtDark font-heading">2018</p>
+              <p class="text-xs text-stone-500 font-medium">Tahun Berdiri KWT</p>
+            </div>
+            <div>
+              <p class="text-2xl font-extrabold text-kwtDark font-heading">4 Zona</p>
+              <p class="text-xs text-stone-500 font-medium">Ekosistem Sirkular</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Visual / Image Card (5 cols on Desktop) -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Decorative Backing Frame -->
+            <div class="absolute -inset-2 bg-gradient-to-r from-kwtAccent to-kwtWarn rounded-3xl blur-md opacity-30"></div>
+            
+            <div class="relative bg-white p-3 rounded-2xl shadow-2xl border border-stone-100 overflow-hidden">
+              <img 
+                src="images/foto_1.jpeg" 
+                alt="Foto Lanskap KWT Mekar Lestari Kwarasan" 
+                class="w-full h-80 sm:h-96 object-cover rounded-xl shadow-inner"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=1200&q=80';"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- BAGIAN C: SECTION 2 - DIGITAL STORYTELLING -->
+  <!-- ========================================== -->
+  <section id="sejarah" class="py-20 bg-white relative">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Sejarah Perjalanan</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
+          Dari Pekarangan Rumah Menjadi Lumbung Pangan & Edukasi
+        </h2>
+        <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
+        <p class="text-kwtTextBody text-center sm:text-lg">
+          Berbekal semangat gotong royong, gerakan kecil yang kami rawat sejak awal kini bertumbuh menjadi ruang pemberdayaan perempuan sekaligus pusat pembelajaran pertanian terpadu.
+        </p>
+      </div>
+
+      <!-- Vertical Editorial Timeline -->
+      <div class="sejarah-timeline">
+
+        <!-- TIMELINE ITEM 1 (2018) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2018</div>
+            <h3>Awal Langkah KWT Mekar Lestari</h3>
+            <p>
+              Berawal dari pertemuan warga Padukuhan Kwarasan, Nogotirto, muncul tekad bersama untuk menjadikan pekarangan rumah sebagai lumbung kedua pemenuhan gizi keluarga. 
+              Pada 9 September 2018, kami resmi melembagakan gerakan ini di bawah kepemimpinan Ibu Riyanti dengan nama Kelompok Wanita Tani (KWT) Mekar Lestari.
+            </p>
+            <p>
+              Berazaskan kekeluargaan, maju bersama, dan migunani, wadah ini kami buka bagi ibu-ibu dan remaja putri untuk belajar budidaya sayur, tanaman obat keluarga (TOGA), hingga mengolah hasil panen demi kesejahteraan bersama.
+            </p>
+          </div>
+
+          <div class="sejarah-gallery">
+            <img 
+              class="main-image"
+              src="images/foto_9.jpeg" 
+              alt="Lahirnya KWT Mekar Lestari 1" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_2.jpeg" 
+              alt="Lahirnya KWT Mekar Lestari 2" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_2.jpeg" 
+              alt="Budidaya sayur dan TOGA KWT Mekar Lestari" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+        </article>
+
+        <!-- TIMELINE ITEM 2 (2022) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2022 - 2023</div>
+            <h3>Jejak Langkah & Prestasi Kami</h3>
+            <p>
+                Perjalanan kami tumbuh dari semangat sederhana ibu-ibu di Kwarasan untuk menyulap lahan pekarangan menjadi ruang yang hijau, produktif, dan bermanfaat. 
+                Pijakan membanggakan itu dimulai pada tahun 2020 di tingkat Daerah Istimewa Yogyakarta, ketika kreativitas penataan kebun mengantarkan kami meraih <strong> Juara Taman Terfavorit  </strong>
+                dalam Lomba Tanam Jahe Merah se-DIY dari PT Bintang Toedjoe, sekaligus menyabet <strong> Juara Harapan 1 </strong> pada Lomba Tanaman Herbal se-DIY yang diselenggarakan oleh PT Naturindo. 
+                Dua penghargaan tersebut menjadi bukti awal bahwa gerakan dari lingkungan rumah mampu memberi dampak nyata bagi kesehatan keluarga dan warga sekitar.
+            </p>
+            <p>
+                Berbekal semangat dari capaian tersebut serta tekad untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman.
+                 Ketekunan dan kekompakan ibu-ibu di kebun pun kembali berbuah manis pada tahun 2022 lewat raihan <strong> Juara 2 Lomba Tanam Cabai Bupati Cup </strong> tingkat Kabupaten Sleman—sebuah pencapaian yang kian menguatkan keyakinan kami bahwa kerja sama 
+                 dari rumah mampu melahirkan karya yang membanggakan warga Kwarasan.
+            </p>
+          </div>
+
+          <div class="chili-gallery">
+            <img 
+              class="chili-main"
+              src="images/foto_3.jpeg" 
+              alt="Juara 2 Lomba Tanam Cabai Bupati Cup" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              class="newspaper"
+              src="images/foto_10.jpeg" 
+              alt="Kliping berita prestasi Lomba Tanam Cabai Bupati Cup" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="sejarah-content">
+             <p>
+                Seiring berjalannya waktu, kami menyadari bahwa keberhasilan sebuah kelompok tidak hanya diukur dari hijaunya lahan dan melimpahnya hasil panen, tetapi juga dari tata kelola organisasi yang rapi dan tertib. Kedisiplinan seluruh pengurus dan 
+                anggota dalam pencatatan kegiatan, pembukuan keuangan, serta pengarsipan data akhirnya membuahkan apresiasi sebagai <strong>Juara 2 Lomba Administrasi</strong> tingkat Kabupaten Sleman pada tahun 2023. Rangkaian prestasi dari tahun ke tahun ini menjadi penegasan 
+                komitmen kami untuk terus tumbuh sebagai kelompok yang solid, profesional, dan berkelanjutan bagi masyarakat.
+            </p>
+          </div>
+        </article>
+
+        <!-- TIMELINE ITEM 3 (2023) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2023</div>
+            <h3>"Babat Alas" Ulang di Lahan TKD</h3>
+            <p>
+              Memasuki pertengahan tahun 2023, kami memberanikan diri melangkah ke babak baru dengan menata lahan Tanah Kas Desa (TKD) seluas 1.200 m² di samping Balai RW 09 Kwarasan. 
+              Perjuangan "babat alas" ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman.
+            </p>
+            <p>
+              Dari lahan yang kami buka dan bersihkan bergotong royong, perlahan kami memadukan kebun hortikultura dan peternakan ayam petelur sebagai ekosistem pertanian terpadu.
+            </p>
+          </div>
+
+          <div class="sejarah-gallery three-grid">
+            <img 
+              src="images/foto_11.jpeg" 
+              alt="Ujian Resiliensi Babat Alas Ulang 1" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_12.jpeg" 
+              alt="Ujian Resiliensi Babat Alas Ulang 2" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_4.jpeg" 
+              alt="Ujian Resiliensi Babat Alas Ulang 3" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+        </article>
+
+        <!-- TIMELINE ITEM 4 (2026) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2026</div>
+            <h3>Membuka Ruang Eduwisata Ramah Anak</h3>
+            <p>
+              Kebun yang kami rawat sehari-hari rupanya menarik perhatian banyak TK dan SD di sekitar Gamping untuk mengajak siswanya belajar langsung di alam. 
+              Menyambut antusiasme tersebut, pada tahun 2026 bersama tim pendamping menyusun kurikulum eduwisata yang disesuaikan dengan jenjang usia anak.
+            </p>
+            <p>
+              Mulai dari mengenal tanaman, menanam bibit, memanen sayur, hingga memberi makan ternak dan ikan, kami berharap kebun ini terus tumbuh sebagai ruang belajar hidup yang migunani bagi generasi masa depan.
+            </p>
+          </div>
+
+          <div class="sejarah-gallery three-grid">
+            <img 
+              src="images/foto_13.jpeg" 
+              alt="Eduwisata Anak Mengenal Benih" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_14.jpeg" 
+              alt="Eduwisata Anak Menanam Tanaman" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_15.jpeg" 
+              alt="Eduwisata Anak Perawatan dan Panen" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- BAGIAN D: SECTION 3 - KATALOG ZONA EKOSISTEM-->
+  <!-- ========================================== -->
+  <section id="ekosistem" class="py-20 bg-kwtMuted relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Ekosistem Sirkular</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
+          Alam yang Saling Menghidupi
+        </h2>
+        <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
+        <p class="text-kwtTextBody text-base sm:text-lg">
+          Di lahan seluas 1.200 m² ini, kami merawat setiap sudut kebun dan ternak agar saling terhubung dalam satu siklus alami yang ramah lingkungan.
+        </p>
+      </div>
+
+      <!-- 4-Column Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- CARD 1: HORTIKULTURA -->
+        <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
+            <img 
+              src="images/foto_5.jpeg" 
+              alt="Zona Kebun Hortikultura" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1592417817098-8f3d6ef23a28?auto=format&fit=crop&w=600&q=80';"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-heading font-bold text-lg text-kwtTextDark mb-2 group-hover:text-kwtAccent transition-colors">
+                Zona Kebun Hortikultura
+              </h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Beragam tanaman pangan harian seperti cabai, tomat, terong, kacang panjang, stroberi, pepaya, hingga belimbing wuluh. Selain untuk memenuhi gizi keluarga, sisa dedaunan kebun juga kami olah kembali menjadi kompos alami.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-emerald-700 font-semibold">
+              <span><i class="fa-solid fa-leaf mr-1"></i> Pangan Pilihan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: AYAM PETELUR -->
+        <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
+            <img 
+              src="images/foto_6.jpeg" 
+              alt="Zona Ayam Petelur" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=600&q=80';"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-heading font-bold text-lg text-kwtTextDark mb-2 group-hover:text-kwtAccent transition-colors">
+                Zona Ayam Petelur
+              </h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Selanjutnya ada Zona Ayam Petelur yang dikelola secara bersih dan higienis untuk menghadirkan pasokan telur segar bagi kebutuhan protein warga. Kotorannya pun tidak dibuang, melainkan dimanfaatkan menjadi pupuk organik.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-amber-700 font-semibold">
+              <span><i class="fa-solid fa-shield-cat mr-1"></i> Sumber Protein</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: KANDANG KAMBING TERPADU -->
+        <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
+            <img 
+              src="images/foto_7.jpeg" 
+              alt="Kandang Kambing Terpadu" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&w=600&q=80';"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-heading font-bold text-lg text-kwtTextDark mb-2 group-hover:text-kwtAccent transition-colors">
+                Zona Ternak Kambing 
+              </h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Melalui kolaborasi hangat bersama Kelompok Tani dan Ternak Waras Barokah, zona ini menjadi mata rantai penting dimana selagi kambing dipelihara secara berkelanjutan, Kotoran ternaknya menjadi bahan baku utama yang akan diolah menjadi pupuk kompos padat bagi tanaman.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-emerald-800 font-semibold">
+              <span><i class="fa-solid fa-arrows-spin mr-1"></i> Penyuplai Kompos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4: BUDIDAYA LELE -->
+        <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
+            <img 
+              src="images/foto_8.jpeg" 
+              alt="Kolam Budidaya Lele" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80';"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-heading font-bold text-lg text-kwtTextDark mb-2 group-hover:text-kwtAccent transition-colors">
+                Zona Budidaya Lele
+              </h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Kami menerapkan sistem perikanan hemat lahan berbasis bioflok dan budidamber. Air sisa kolam lele yang kaya akan nutrisi alami secara rutin dialirkan ke bedengan sebagai pupuk organik cair penyubur tanaman hortikultura.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-cyan-700 font-semibold">
+              <span><i class="fa-solid fa-droplet mr-1"></i> Pupuk Organik Cair</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- BAGIAN E: FORM RESERVASI & CALENDAR SECTION -->
+  <!-- ========================================== -->
+  <section id="reservasi" class="py-20 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Pendaftaran Eduwisata</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
+          Mari Belajar & Bertumbuh Bersama Alam di KWT Mekar Lestari
+        </h2>
+        <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
+        <p class="text-kwtTextBody text-center sm:text-lg">
+          Tentukan hari pilihan Anda melalui kalender, lalu isi formulir di bawah ini untuk mengonfirmasi ketersediaan jadwal dengan pengurus.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- LEFT COLUMN: Google Calendar Simulation Frame (5 Cols) -->
+        <div class="lg:col-span-5 bg-kwtMuted p-6 rounded-3xl border border-stone-200/80 shadow-md">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-heading font-bold text-lg text-kwtDark flex items-center gap-2">
+              <i class="fa-regular fa-calendar-days text-kwtWarn"></i>
+              <span>Kalender Rencana Kunjungan</span>
+            </h3>
+          </div>
+          <p class="text-xs text-stone-500 mb-4">
+            Silakan cek kalender berikut untuk menyesuaikan rencana kegiatan dengan hari kerja atau tanggal merah.
+          </p>
+          
+          <!-- Calendar Frame Wrapper -->
+          <div class="w-full bg-white rounded-xl shadow-inner overflow-hidden border border-stone-200">
+            <!-- Simulated Embedded Google Calendar IFRAME -->
+            <iframe 
+              src="https://calendar.google.com/calendar/embed?src=be51937166901d88dc232e093de692159e782946387a2453e1ab9d351918b6ff%40group.calendar.google.com&src=id.indonesian%23holiday%40group.v.calendar.google.com&ctz=Asia%2FJakarta"
+              style="border: 0;" 
+              width="100%" 
+              height="350" 
+              frameborder="0" 
+              scrolling="no" 
+              title="Kalender Reservasi Eduwisata KWT Mekar Lestari"
+              class="w-full rounded-xl">
+            </iframe>
+          </div>
+
+          <!-- Quick Info Cards -->
+          <div class="mt-6 space-y-3">
+            <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-stone-200 text-xs">
+              <i class="fa-solid fa-clock text-kwtAccent text-base mt-0.5"></i>
+              <div>
+                <p class="font-bold text-stone-800">Jam Operasional Eduwisata</p>
+                <p class="text-stone-600"> 08.00 - 14.00 WIB (Dengan Konfirmasi)</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-stone-200 text-xs">
+              <i class="fa-solid fa-user-group text-kwtWarn text-base mt-0.5"></i>
+              <div>
+                <p class="font-bold text-stone-800">Kapasitas Rombongan</p>
+                <p class="text-stone-600">Maksimal 50 Peserta per sesi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Booking Form with Instant Validation (7 Cols) -->
+        <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-stone-200/80 shadow-xl">
+          <div class="mb-6">
+            <h3 class="font-heading font-bold text-2xl text-kwtTextDark mb-1">
+              Formulir Permohonan Kunjungan
+            </h3>
+            <p class="text-sm text-stone-500">
+              Lengkapi data kunjungan di bawah ini untuk melanjutkan proses reservasi. Pastikan semua kolom wajib diisi dengan benar.
+            </p>
+          </div>
+
+          <!-- Alert Container for Dynamic Validation Feedback -->
+          <div id="form-alert" class="hidden mb-6 p-4 rounded-xl text-sm font-medium transition-all"></div>
+
+          <form id="booking-form" class="space-y-6" novalidate>
+            
+            <!-- Input 1: Nama Instansi -->
+            <div>
+              <label for="nama_instansi" class="block text-sm font-bold text-stone-700 mb-2">
+                Nama Instansi / Sekolah / Kelompok <span class="text-red-500">*</span>
+              </label>
+              <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-400">
+                  <i class="fa-solid fa-building"></i>
+                </div>
+                <input 
+                  type="text" 
+                  id="nama_instansi" 
+                  name="nama_instansi"
+                  placeholder="Contoh: TK Pembina Sleman / Kelompok Tani Mandiri" 
+                  class="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-kwtAccent focus:border-transparent text-stone-800 placeholder-stone-400 text-sm transition-all bg-stone-50/50"
+                  required
+                />
+              </div>
+              <p id="err-nama" class="hidden text-xs text-red-500 mt-1 font-medium">Nama instansi wajib diisi.</p>
+            </div>
+
+            <!-- Input Grid (Tanggal Kunjungan & Jumlah Tamu) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+            <!-- Input 2: Tanggal Kunjungan -->
+              <div class="min-w-0">
+                <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
+                  Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
+                </label>
+                <div class="flex items-center w-full min-w-0 rounded-xl border border-stone-300 focus-within:ring-2 focus-within:ring-kwtAccent focus-within:border-transparent bg-stone-50/50 px-3 py-2.5 sm:py-3 transition-all">
+                  <i class="fa-solid fa-calendar-day text-stone-400 text-sm mr-2.5 shrink-0"></i>
+                  <input 
+                    type="date" 
+                    id="tanggal_kunjungan" 
+                    name="tanggal_kunjungan"
+                    class="flex-1 min-w-0 w-full bg-transparent text-stone-800 text-sm focus:outline-none"
+                    required
+                  />
+                </div>
+                <p id="err-tanggal" class="hidden text-xs text-red-500 mt-1 font-medium">Rencana tanggal kunjungan wajib diisi.</p>
+              </div>
+
+              <!-- Input 3: Jumlah Rombongan -->
+              <div>
+                <label for="jumlah_tamu" class="block text-sm font-bold text-stone-700 mb-2">
+                  Jumlah Estimasi Rombongan <span class="text-red-500">*</span>
+                </label>
+                <div class="relative">
+                  <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-400">
+                    <i class="fa-solid fa-users"></i>
+                  </div>
+                  <input 
+                    type="number" 
+                    id="jumlah_tamu" 
+                    name="jumlah_tamu"
+                    min="1"
+                    placeholder="Contoh: 25" 
+                    class="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-kwtAccent focus:border-transparent text-stone-800 placeholder-stone-400 text-sm transition-all bg-stone-50/50"
+                    required
+                  />
+                </div>
+                <p id="err-tamu" class="hidden text-xs text-red-500 mt-1 font-medium">Jumlah tamu harus lebih besar dari 0.</p>
+              </div>
+
+            </div>
+
+            <!-- Submit Button Trigger -->
+            <button 
+              type="submit" 
+              class="w-full bg-kwtAccent hover:bg-kwtDark text-white font-bold py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3 transform hover:-translate-y-0.5 active:translate-y-0"
+            >
+              <i class="fa-brands fa-whatsapp text-2xl text-emerald-300"></i>
+              <span class="text-base">Kirim Permohonan via WhatsApp</span>
+            </button>
+
+            <p class="text-xs text-stone-400 text-center">
+              Sistem akan memformat pesan dan mengarahkan Anda langsung ke kontak WhatsApp Ibu Riyanti (Pengurus KWT).
+            </p>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- BAGIAN F: FOOTER                           -->
+  <!-- ========================================== -->
+  <footer class="bg-kwtDark text-white pt-16 pb-12 border-t border-emerald-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-emerald-800/80">
+        
+        <!-- Brand Info (5 Cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="font-heading font-extrabold text-xl tracking-wider text-white">
+              KWT MEKAR LESTARI
+            </span>
+          </div>
+          <p class="text-emerald-100/80 text-sm leading-relaxed max-w-sm">
+           Kawasan Lumbung Mataraman dan Eduwisata Pertanian Terpadu berbasis pemberdayaan perempuan untuk mendukung ketahanan pangan dan edukasi lingkungan anak.
+          </p>
+          <div class="flex items-center gap-4 text-emerald-200 pt-2">
+            <a href="https://www.facebook.com/61591661360698/" class="w-9 h-9 rounded-full bg-emerald-900/80 flex items-center justify-center hover:bg-kwtWarn hover:text-stone-900 transition-colors" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#reservasi" class="w-9 h-9 rounded-full bg-emerald-900/80 flex items-center justify-center hover:bg-kwtWarn hover:text-stone-900 transition-colors" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.youtube.com/@KWTMEKARLESTARI" class="w-9 h-9 rounded-full bg-emerald-900/80 flex items-center justify-center hover:bg-kwtWarn hover:text-stone-900 transition-colors" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links (3 Cols) -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-heading font-bold text-white uppercase tracking-wider">Navigasi Pintar</h4>
+          <ul class="space-y-2 text-sm text-emerald-100/80">
+            <li><a href="#hero" class="hover:text-white transition-colors"><i class="fa-solid fa-angle-right text-xs text-kwtAccent mr-2"></i> Beranda Utama</a></li>
+            <li><a href="#sejarah" class="hover:text-white transition-colors"><i class="fa-solid fa-angle-right text-xs text-kwtAccent mr-2"></i> Sejarah Perjalanan</a></li>
+            <li><a href="#ekosistem" class="hover:text-white transition-colors"><i class="fa-solid fa-angle-right text-xs text-kwtAccent mr-2"></i> Ekosistem Sirkular</a></li>
+            <li><a href="#reservasi" class="hover:text-white transition-colors"><i class="fa-solid fa-angle-right text-xs text-kwtAccent mr-2"></i> Pendaftaran Eduwisata</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Address (4 Cols) -->
+        <div class="lg:col-span-4 space-y-3">
+          <h4 class="font-heading font-bold text-white uppercase tracking-wider">Lokasi & Kontak</h4>
+          <div class="space-y-3 text-sm text-emerald-100/80">
+            <p class="flex items-start gap-3">
+              <i class="fa-solid fa-location-dot text-base mt-1"></i>
+              <span>RW 09, Padukuhan Kwarasan, Kalurahan Nogotirto, Kapanewon Gamping, Kabupaten Sleman, D.I. Yogyakarta</span>
+            </p>
+            <p class="flex items-center gap-3">
+              <i class="fa-solid fa-user-check text-base"></i>
+              <span>Ibu Riyanti</span>
+            </p>
+            <p class="flex items-center gap-3">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>+62 856-4085-2101</span>
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-emerald-300/70 gap-4">
+        <p>© 2026 KWT Mekar Lestari Kwarasan. Hak Cipta Dilindungi Undang-Undang.</p>
+        <p class="flex items-center gap-1">
+          <span>Dikembangkan bersama DAFILA UNJAYA</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT STRING ENGINE & VALIDATION LOGIC-->
+  <!-- ========================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      
+      // 1. MOBILE DRAWER INTERACTION
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const burgerIcon = document.getElementById('burger-icon');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function() {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          if (isHidden) {
+            mobileMenu.classList.remove('hidden');
+            burgerIcon.classList.remove('fa-bars');
+            burgerIcon.classList.add('fa-xmark');
+          } else {
+            mobileMenu.classList.add('hidden');
+            burgerIcon.classList.remove('fa-xmark');
+            burgerIcon.classList.add('fa-bars');
+          }
+        });
+
+        // Close mobile drawer when link clicked
+        mobileNavLinks.forEach(link => {
+          link.addEventListener('click', function() {
+            mobileMenu.classList.add('hidden');
+            burgerIcon.classList.remove('fa-xmark');
+            burgerIcon.classList.add('fa-bars');
+          });
+        });
+      }
+
+      // 2. SET MINIMUM DATE FOR RESERVATION INPUT TO TODAY
+      const dateInput = document.getElementById('tanggal_kunjungan');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+      }
+
+      // 3. FORM RESERVASI & WHATSAPP REDIRECTION ENGINE
+      const bookingForm = document.getElementById('booking-form');
+      const inputNama = document.getElementById('nama_instansi');
+      const inputTanggal = document.getElementById('tanggal_kunjungan');
+      const inputTamu = document.getElementById('jumlah_tamu');
+      
+      const errNama = document.getElementById('err-nama');
+      const errTanggal = document.getElementById('err-tanggal');
+      const errTamu = document.getElementById('err-tamu');
+      const formAlert = document.getElementById('form-alert');
+
+      // WhatsApp Engine Endpoint Config
+      const TARGET_PHONE = "6285640852101"; // Nomor WA Ibu Riyanti
+
+      bookingForm.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        // Reset state & error message displays
+        let isValid = true;
+        errNama.classList.add('hidden');
+        errTanggal.classList.add('hidden');
+        errTamu.classList.add('hidden');
+        formAlert.classList.add('hidden');
+        formAlert.className = 'hidden mb-6 p-4 rounded-xl text-sm font-medium transition-all';
+
+        // Read & Trim inputs
+        const namaValue = inputNama.value.trim();
+        const tanggalValue = inputTanggal.value;
+        const tamuValue = parseInt(inputTamu.value, 10);
+
+        // Validation Rule 1: Nama Instansi NOT_EMPTY
+        if (!namaValue) {
+          errNama.classList.remove('hidden');
+          isValid = false;
+        }
+
+        // Validation Rule 2: Tanggal NOT_EMPTY & MUST_BE_FUTURE_DATE
+        if (!tanggalValue) {
+          errTanggal.innerText = 'Rencana tanggal kunjungan wajib diisi.';
+          errTanggal.classList.remove('hidden');
+          isValid = false;
+        } else {
+          // Verify selected date isn't in past
+          const selectedDate = new Date(tanggalValue + 'T00:00:00');
+          const todayDate = new Date();
+          todayDate.setHours(0, 0, 0, 0);
+
+          if (selectedDate < todayDate) {
+            errTanggal.innerText = 'Tanggal kunjungan tidak boleh di masa lalu.';
+            errTanggal.classList.remove('hidden');
+            isValid = false;
+          }
+        }
+
+        // Validation Rule 3: Jumlah Tamu NOT_EMPTY & VALUE > 0
+        if (!tamuValue || isNaN(tamuValue) || tamuValue <= 0) {
+          errTamu.classList.remove('hidden');
+          isValid = false;
+        }
+
+        if (!isValid) {
+          // Display validation error banner
+          formAlert.innerText = 'Mohon lengkapi formulir dengan data yang valid sebelum melanjutkan.';
+          formAlert.classList.remove('hidden');
+          formAlert.classList.add('bg-red-100', 'text-red-800', 'border', 'border-red-200');
+          return;
+        }
+
+        // Date Parsing Logic Data (Locale "id-ID")
+        // Date Options Array: { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }
+        const dateObj = new Date(tanggalValue + 'T00:00:00');
+        const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        const tanggalKunjunganTerformat = dateObj.toLocaleDateString('id-ID', dateOptions);
+
+        // Concatenate string template
+        const rawMessage = `Halo Ibu Riyanti / Pengurus KWT Mekar Lestari, perkenalkan kami dari *${namaValue}*.\n\n` +
+          `Kami berencana mengajukan permohonan kunjungan eduwisata pada:\n` +
+          `- Hari/Tanggal: *${tanggalKunjunganTerformat}*\n` +
+          `- Estimasi Rombongan: *${tamuValue} Orang*\n\n` +
+          `Mohon informasi ketersediaan tempat serta konfirmasi lebih lanjut. Terima kasih banyak.`;
+
+        // URL Encode & Build Endpoint Target
+        const encodedMessage = encodeURIComponent(rawMessage);
+        const whatsappURL = `https://wa.me/${TARGET_PHONE}?text=${encodedMessage}`;
+
+        // Feedback Banner Success
+        formAlert.innerText = 'Menghubungkan ke WhatsApp Ibu Riyanti...';
+        formAlert.classList.remove('hidden');
+        formAlert.classList.add('bg-emerald-100', 'text-emerald-900', 'border', 'border-emerald-300');
+
+        // Redirect to WhatsApp endpoint in new tab
+        setTimeout(function() {
+          window.open(whatsappURL, '_blank');
+        }, 600);
+
+      });
+
+    });
+  </script>
+</body>
+</html>
