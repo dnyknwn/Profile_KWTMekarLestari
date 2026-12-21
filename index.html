@@ -6,22 +6,6 @@
   
   <!-- SEO & Metadata -->
   <title>KWT Mekar Lestari Kwarasan - Eduwisata Pertanian Terpadu Sleman</title>
-  <meta name="description" content="Website Resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping. Pusat informasi ketahanan pangan, integrated farming, dan reservasi eduwisata anak.">
-  <meta name="keywords" content="KWT Mekar Lestari, Lumbung Mataraman Sleman, Eduwisata Kwarasan, Pertanian Terpadu Jogja, Reservasi Eduwisata Anak.">
-  <meta name="author" content="KWT Mekar Lestari Kwarasan">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- SEO Meta Tags -->
   <meta name="description" content="Website resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping, Sleman. Kawasan Lumbung Mataraman dan Eduwisata Pertanian & Peternakan Terpadu berbasis pemberdayaan perempuan.">
   <meta name="keywords" content="KWT Mekar Lestari, KWT Mekar Lestari Kwarasan, Eduwisata Pertanian Sleman, Lumbung Mataraman Nogotirto, Outing Class Anak Gamping Sleman, Pertanian Terpadu Yogyakarta">
   <meta name="author" content="KWT Mekar Lestari Kwarasan">
@@ -35,277 +19,22 @@
   <meta property="og:url" content="https://github.io">
   <meta property="og:type" content="website">
 
-  <!-- Tailwind Configuration for Theme Colors -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            kwtDark: '#064e3b',     /* COLOR_PRIMARY_DARK */
-            kwtAccent: '#059669',   /* COLOR_PRIMARY_ACCENT */
-            kwtWarn: '#f59e0b',     /* COLOR_SECONDARY_WARN */
-            kwtMuted: '#f5f5f4',    /* COLOR_BACKGROUND_MUTED */
-            kwtTextDark: '#1c1917',
-            kwtTextBody: '#44403c'
-          },
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            heading: ['Plus Jakarta Sans', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <style>
-    /* Custom Scrollbar Styling */
-    ::-webkit-scrollbar {
-      width: 10px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #f5f5f4;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #059669;
-      border-radius: 5px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #064e3b;
-    }
+  <!-- Tailwind Configuration -->
+  <script src="js/tailwind.config.js"></script>
 
-    /* Gradient overlay for cards */
-    .img-gradient-overlay {
-      background: linear-gradient(to top, rgba(6, 78, 59, 0.85) 0%, rgba(6, 78, 59, 0) 100%);
-    }
-  </style>
-
-  <!-- Style Khusus Section Sejarah (Editorial Timeline) -->
-  <style>
-    #sejarah .sejarah-timeline {
-      position: relative;
-    }
-
-    #sejarah .sejarah-timeline::before {
-      content: "";
-      position: absolute;
-      left: 22px;
-      top: 15px;
-      bottom: 25px;
-      width: 2px;
-      background: #91aa7b;
-    }
-
-    #sejarah .sejarah-item {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1.05fr 1.35fr;
-      gap: 36px;
-      align-items: start;
-      padding: 30px 0 45px 75px;
-      border-bottom: 1px solid #e7ebdf;
-    }
-
-    #sejarah .sejarah-item:last-child {
-      border-bottom: none;
-    }
-
-    #sejarah .sejarah-item::before {
-      content: "";
-      position: absolute;
-      left: 13px;
-      top: 35px;
-      width: 18px;
-      height: 18px;
-      background: #648b47;
-      border: 4px solid #ffffff;
-      outline: 1px solid #648b47;
-      border-radius: 50%;
-      z-index: 2;
-    }
-
-    #sejarah .sejarah-badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      color: #4d7034;
-      background: #eef5e8;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-
-    #sejarah .sejarah-year {
-      color: #254c39;
-      font-size: 38px;
-      font-weight: 700;
-      line-height: 1.15;
-      margin-bottom: 10px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-
-    #sejarah .sejarah-content h3 {
-      font-size: 21px;
-      color: #244b38;
-      line-height: 1.35;
-      margin-bottom: 12px;
-      font-weight: 700;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-
-    #sejarah .sejarah-content p {
-      color: #59665f;
-      font-size: 15px;
-      line-height: 1.7;
-      margin-bottom: 13px;
-    }
-
-    #sejarah .sejarah-content p:last-child {
-      margin-bottom: 0;
-    }
-
-    #sejarah .sejarah-gallery {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      align-content: start;
-    }
-
-    #sejarah .sejarah-gallery img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 12px;
-      display: block;
-      background: #eef1ec;
-    }
-
-    #sejarah .sejarah-gallery .main-image {
-      grid-column: span 2;
-      height: 245px;
-    }
-
-    #sejarah .sejarah-gallery.three-grid img:first-child {
-      grid-column: span 2;
-      height: 235px;
-    }
-
-    #sejarah .sejarah-gallery.three-grid img:not(:first-child) {
-      height: 165px;
-    }
-
-    /* FOTO 2022 + KLIPING */
-    #sejarah .chili-gallery {
-      position: relative;
-      padding-bottom: 45px;
-    }
-
-    #sejarah .chili-gallery .chili-main {
-      width: 100%;
-      height: 300px;
-      object-fit: cover;
-      border-radius: 12px;
-      display: block;
-      background: #eef1ec;
-    }
-
-    #sejarah .chili-gallery .newspaper {
-      position: absolute;
-      width: 43%;
-      height: 155px;
-      object-fit: cover;
-      right: -8px;
-      bottom: 0;
-      border: 5px solid #ffffff;
-      border-radius: 9px;
-      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
-      transform: rotate(4deg);
-      background: #eef1ec;
-    }
-
-    @media (max-width: 768px) {
-      #sejarah .sejarah-timeline::before {
-        left: 10px;
-      }
-
-      #sejarah .sejarah-item {
-        display: flex;
-        flex-direction: column;
-        gap: 18px;
-        padding: 18px 0 35px 35px;
-      }
-
-      #sejarah .sejarah-item::before {
-        left: 1px;
-        top: 25px;
-        width: 15px;
-        height: 15px;
-      }
-
-      #sejarah .sejarah-year {
-        font-size: 29px;
-        margin-bottom: 8px;
-      }
-
-      #sejarah .sejarah-content h3 {
-        font-size: 18px;
-      }
-
-      #sejarah .sejarah-content p {
-        font-size: 15px;
-        line-height: 1.75;
-      }
-
-      #sejarah .sejarah-gallery {
-        width: 100%;
-        gap: 8px;
-      }
-
-      #sejarah .sejarah-gallery img,
-      #sejarah .sejarah-gallery.three-grid img:not(:first-child) {
-        height: 130px;
-        border-radius: 10px;
-      }
-
-      #sejarah .sejarah-gallery .main-image,
-      #sejarah .sejarah-gallery.three-grid img:first-child {
-        height: 195px;
-      }
-
-      #sejarah .chili-gallery {
-        width: 100%;
-        margin-top: 8px;
-        padding-bottom: 35px;
-        padding-right: 5px;
-      }
-
-      #sejarah .chili-gallery .chili-main {
-        height: 220px;
-      }
-
-      #sejarah .chili-gallery .newspaper {
-        width: 43%;
-        height: 115px;
-        right: 0;
-        bottom: 0;
-        border-width: 4px;
-      }
-    }
-
-    @media (max-width: 380px) {
-      #sejarah .sejarah-content p {
-        font-size: 14px;
-      }
-
-      #sejarah .sejarah-gallery .main-image,
-      #sejarah .sejarah-gallery.three-grid img:first-child {
-        height: 165px;
-      }
-
-      #sejarah .chili-gallery .chili-main {
-        height: 180px;
-      }
-    }
-  </style>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-kwtMuted text-kwtTextBody font-sans antialiased overflow-x-hidden selection:bg-kwtAccent selection:text-white">
 
@@ -463,8 +192,28 @@
         <!-- TIMELINE ITEM 1 (2018) -->
         <article class="sejarah-item">
           <div class="sejarah-content">
+            <div class="sejarah-gallery">
+              <img 
+                class="main-image"
+                src="images/foto_9.jpeg" 
+                alt="Lahirnya KWT Mekar Lestari 1" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                src="images/foto_2.jpeg" 
+                alt="Lahirnya KWT Mekar Lestari 2" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                src="images/foto_2.jpeg" 
+                alt="Budidaya sayur dan TOGA KWT Mekar Lestari" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+              />
+            </div>
+
             <div class="sejarah-year">2018</div>
             <h3>Awal Langkah KWT Mekar Lestari</h3>
+
             <p>
               Berawal dari pertemuan warga Padukuhan Kwarasan, Nogotirto, muncul tekad bersama untuk menjadikan pekarangan rumah sebagai lumbung kedua pemenuhan gizi keluarga. 
               Pada 9 September 2018, kami resmi melembagakan gerakan ini di bawah kepemimpinan Ibu Riyanti dengan nama Kelompok Wanita Tani (KWT) Mekar Lestari.
@@ -473,64 +222,44 @@
               Berazaskan kekeluargaan, maju bersama, dan migunani, wadah ini kami buka bagi ibu-ibu dan remaja putri untuk belajar budidaya sayur, tanaman obat keluarga (TOGA), hingga mengolah hasil panen demi kesejahteraan bersama.
             </p>
           </div>
-
-          <div class="sejarah-gallery">
-            <img 
-              class="main-image"
-              src="images/foto_9.jpeg" 
-              alt="Lahirnya KWT Mekar Lestari 1" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              src="images/foto_2.jpeg" 
-              alt="Lahirnya KWT Mekar Lestari 2" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              src="images/foto_2.jpeg" 
-              alt="Budidaya sayur dan TOGA KWT Mekar Lestari" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-            />
-          </div>
         </article>
 
-        <!-- TIMELINE ITEM 2 (2022) -->
+        <!-- TIMELINE ITEM 2 (2020 - 2023) -->
         <article class="sejarah-item">
           <div class="sejarah-content">
-            <div class="sejarah-year">2022 - 2023</div>
-            <h3>Jejak Langkah & Prestasi Kami</h3>
-            <p>
-                Perjalanan kami tumbuh dari semangat sederhana ibu-ibu di Kwarasan untuk menyulap lahan pekarangan menjadi ruang yang hijau, produktif, dan bermanfaat. 
-                Pijakan membanggakan itu dimulai pada tahun 2020 di tingkat Daerah Istimewa Yogyakarta, ketika kreativitas penataan kebun mengantarkan kami meraih <strong> Juara Taman Terfavorit  </strong>
-                dalam Lomba Tanam Jahe Merah se-DIY dari PT Bintang Toedjoe, sekaligus menyabet <strong> Juara Harapan 1 </strong> pada Lomba Tanaman Herbal se-DIY yang diselenggarakan oleh PT Naturindo. 
-                Dua penghargaan tersebut menjadi bukti awal bahwa gerakan dari lingkungan rumah mampu memberi dampak nyata bagi kesehatan keluarga dan warga sekitar.
-            </p>
-            <p>
-                Berbekal semangat dari capaian tersebut serta tekad untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman.
-                 Ketekunan dan kekompakan ibu-ibu di kebun pun kembali berbuah manis pada tahun 2022 lewat raihan <strong> Juara 2 Lomba Tanam Cabai Bupati Cup </strong> tingkat Kabupaten Sleman—sebuah pencapaian yang kian menguatkan keyakinan kami bahwa kerja sama 
-                 dari rumah mampu melahirkan karya yang membanggakan warga Kwarasan.
-            </p>
-          </div>
+            <div class="chili-gallery">
+              <img 
+                class="chili-main"
+                src="images/foto_3.jpeg" 
+                alt="Juara 2 Lomba Tanam Cabai Bupati Cup" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                class="newspaper"
+                src="images/foto_10.jpeg" 
+                alt="Kliping berita prestasi Lomba Tanam Cabai Bupati Cup" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+              />
+            </div>
 
-          <div class="chili-gallery">
-            <img 
-              class="chili-main"
-              src="images/foto_3.jpeg" 
-              alt="Juara 2 Lomba Tanam Cabai Bupati Cup" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              class="newspaper"
-              src="images/foto_10.jpeg" 
-              alt="Kliping berita prestasi Lomba Tanam Cabai Bupati Cup" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
-            />
-          </div>
-          <div class="sejarah-content">
-             <p>
-                Seiring berjalannya waktu, kami menyadari bahwa keberhasilan sebuah kelompok tidak hanya diukur dari hijaunya lahan dan melimpahnya hasil panen, tetapi juga dari tata kelola organisasi yang rapi dan tertib. Kedisiplinan seluruh pengurus dan 
-                anggota dalam pencatatan kegiatan, pembukuan keuangan, serta pengarsipan data akhirnya membuahkan apresiasi sebagai <strong>Juara 2 Lomba Administrasi</strong> tingkat Kabupaten Sleman pada tahun 2023. Rangkaian prestasi dari tahun ke tahun ini menjadi penegasan 
-                komitmen kami untuk terus tumbuh sebagai kelompok yang solid, profesional, dan berkelanjutan bagi masyarakat.
+            <div class="sejarah-year">2020 - 2023</div>
+            <h3>Jejak Langkah & Prestasi Kami</h3>
+
+            <p>
+              Perjalanan kami tumbuh dari semangat sederhana ibu-ibu di Kwarasan untuk mengubah lahan pekarangan menjadi ruang yang hijau, produktif, dan bermanfaat. 
+              Pijakan membanggakan itu dimulai pada tahun 2020 di tingkat Daerah Istimewa Yogyakarta, ketika kreativitas penataan kebun mengantarkan kami meraih <strong>Juara Taman Terfavorit</strong> 
+              dalam Lomba Tanam Jahe Merah se-DIY dari PT Bintang Toedjoe, sekaligus menyabet <strong>Juara Harapan 1</strong> pada Lomba Tanaman Herbal se-DIY yang diselenggarakan oleh PT Naturindo. 
+              Dua penghargaan tersebut menjadi bukti awal bahwa gerakan dari lingkungan rumah mampu memberi dampak nyata bagi kesehatan keluarga dan warga sekitar.
+            </p>
+            <p>
+              Berbekal semangat dari capaian tersebut serta tekad untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman.
+              Ketekunan dan kekompakan ibu-ibu di kebun pun kembali berbuah manis pada tahun 2022 lewat raihan <strong>Juara 2 Lomba Tanam Cabai Bupati Cup</strong> tingkat Kabupaten Sleman—sebuah pencapaian yang kian menguatkan keyakinan kami bahwa kerja sama 
+              dari rumah mampu melahirkan karya yang membanggakan warga Kwarasan.
+            </p>
+            <p>
+              Seiring berjalannya waktu, kami menyadari bahwa keberhasilan sebuah kelompok tidak hanya diukur dari hijaunya lahan dan melimpahnya hasil panen, tetapi juga dari tata kelola organisasi yang rapi dan tertib. Kedisiplinan seluruh pengurus dan 
+              anggota dalam pencatatan kegiatan, pembukuan keuangan, serta pengarsipan data akhirnya membuahkan apresiasi sebagai <strong>Juara 2 Lomba Administrasi</strong> tingkat Kabupaten Sleman pada tahun 2023. Rangkaian prestasi dari tahun ke tahun ini menjadi penegasan 
+              komitmen kami untuk terus tumbuh sebagai kelompok yang solid, profesional, dan berkelanjutan bagi masyarakat.
             </p>
           </div>
         </article>
@@ -538,8 +267,27 @@
         <!-- TIMELINE ITEM 3 (2023) -->
         <article class="sejarah-item">
           <div class="sejarah-content">
+            <div class="sejarah-gallery three-grid">
+              <img 
+                src="images/foto_11.jpeg" 
+                alt="Ujian Resiliensi Babat Alas Ulang 1" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                src="images/foto_12.jpeg" 
+                alt="Ujian Resiliensi Babat Alas Ulang 2" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                src="images/foto_4.jpeg" 
+                alt="Ujian Resiliensi Babat Alas Ulang 3" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+              />
+            </div>
+
             <div class="sejarah-year">2023</div>
             <h3>"Babat Alas" Ulang di Lahan TKD</h3>
+
             <p>
               Memasuki pertengahan tahun 2023, kami memberanikan diri melangkah ke babak baru dengan menata lahan Tanah Kas Desa (TKD) seluas 1.200 m² di samping Balai RW 09 Kwarasan. 
               Perjuangan "babat alas" ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman.
@@ -548,31 +296,32 @@
               Dari lahan yang kami buka dan bersihkan bergotong royong, perlahan kami memadukan kebun hortikultura dan peternakan ayam petelur sebagai ekosistem pertanian terpadu.
             </p>
           </div>
-
-          <div class="sejarah-gallery three-grid">
-            <img 
-              src="images/foto_11.jpeg" 
-              alt="Ujian Resiliensi Babat Alas Ulang 1" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              src="images/foto_12.jpeg" 
-              alt="Ujian Resiliensi Babat Alas Ulang 2" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              src="images/foto_4.jpeg" 
-              alt="Ujian Resiliensi Babat Alas Ulang 3" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-            />
-          </div>
         </article>
 
         <!-- TIMELINE ITEM 4 (2026) -->
         <article class="sejarah-item">
           <div class="sejarah-content">
+            <div class="sejarah-gallery three-grid">
+              <img 
+                src="images/foto_13.jpeg" 
+                alt="Eduwisata Anak Mengenal Benih" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                src="images/foto_14.jpeg" 
+                alt="Eduwisata Anak Menanam Tanaman" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+              />
+              <img 
+                src="images/foto_15.jpeg" 
+                alt="Eduwisata Anak Perawatan dan Panen" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+              />
+            </div>
+
             <div class="sejarah-year">2026</div>
             <h3>Membuka Ruang Eduwisata Ramah Anak</h3>
+
             <p>
               Kebun yang kami rawat sehari-hari rupanya menarik perhatian banyak TK dan SD di sekitar Gamping untuk mengajak siswanya belajar langsung di alam. 
               Menyambut antusiasme tersebut, pada tahun 2026 bersama tim pendamping menyusun kurikulum eduwisata yang disesuaikan dengan jenjang usia anak.
@@ -580,24 +329,6 @@
             <p>
               Mulai dari mengenal tanaman, menanam bibit, memanen sayur, hingga memberi makan ternak dan ikan, kami berharap kebun ini terus tumbuh sebagai ruang belajar hidup yang migunani bagi generasi masa depan.
             </p>
-          </div>
-
-          <div class="sejarah-gallery three-grid">
-            <img 
-              src="images/foto_13.jpeg" 
-              alt="Eduwisata Anak Mengenal Benih" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              src="images/foto_14.jpeg" 
-              alt="Eduwisata Anak Menanam Tanaman" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
-            />
-            <img 
-              src="images/foto_15.jpeg" 
-              alt="Eduwisata Anak Perawatan dan Panen" 
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-            />
           </div>
         </article>
 
@@ -768,7 +499,6 @@
           
           <!-- Calendar Frame Wrapper -->
           <div class="w-full bg-white rounded-xl shadow-inner overflow-hidden border border-stone-200">
-            <!-- Simulated Embedded Google Calendar IFRAME -->
             <iframe 
               src="https://calendar.google.com/calendar/embed?src=be51937166901d88dc232e093de692159e782946387a2453e1ab9d351918b6ff%40group.calendar.google.com&src=id.indonesian%23holiday%40group.v.calendar.google.com&ctz=Asia%2FJakarta"
               style="border: 0;" 
@@ -787,7 +517,7 @@
               <i class="fa-solid fa-clock text-kwtAccent text-base mt-0.5"></i>
               <div>
                 <p class="font-bold text-stone-800">Jam Operasional Eduwisata</p>
-                <p class="text-stone-600"> 08.00 - 14.00 WIB (Dengan Konfirmasi)</p>
+                <p class="text-stone-600">08.00 - 14.00 WIB (Dengan Konfirmasi)</p>
               </div>
             </div>
             <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-stone-200 text-xs">
@@ -840,7 +570,7 @@
             <!-- Input Grid (Tanggal Kunjungan & Jumlah Tamu) -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               
-            <!-- Input 2: Tanggal Kunjungan -->
+              <!-- Input 2: Tanggal Kunjungan -->
               <div class="min-w-0">
                 <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
                   Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
@@ -920,7 +650,7 @@
             </span>
           </div>
           <p class="text-emerald-100/80 text-sm leading-relaxed max-w-sm">
-           Kawasan Lumbung Mataraman dan Eduwisata Pertanian Terpadu berbasis pemberdayaan perempuan untuk mendukung ketahanan pangan dan edukasi lingkungan anak.
+            Kawasan Lumbung Mataraman dan Eduwisata Pertanian Terpadu berbasis pemberdayaan perempuan untuk mendukung ketahanan pangan dan edukasi lingkungan anak.
           </p>
           <div class="flex items-center gap-4 text-emerald-200 pt-2">
             <a href="https://www.facebook.com/61591661360698/" class="w-9 h-9 rounded-full bg-emerald-900/80 flex items-center justify-center hover:bg-kwtWarn hover:text-stone-900 transition-colors" aria-label="Facebook">
@@ -977,148 +707,7 @@
     </div>
   </footer>
 
-
-  <!-- ========================================== -->
-  <!-- JAVASCRIPT STRING ENGINE & VALIDATION LOGIC-->
-  <!-- ========================================== -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      
-      // 1. MOBILE DRAWER INTERACTION
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      const burgerIcon = document.getElementById('burger-icon');
-      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
-
-      if (mobileBtn && mobileMenu) {
-        mobileBtn.addEventListener('click', function() {
-          const isHidden = mobileMenu.classList.contains('hidden');
-          if (isHidden) {
-            mobileMenu.classList.remove('hidden');
-            burgerIcon.classList.remove('fa-bars');
-            burgerIcon.classList.add('fa-xmark');
-          } else {
-            mobileMenu.classList.add('hidden');
-            burgerIcon.classList.remove('fa-xmark');
-            burgerIcon.classList.add('fa-bars');
-          }
-        });
-
-        // Close mobile drawer when link clicked
-        mobileNavLinks.forEach(link => {
-          link.addEventListener('click', function() {
-            mobileMenu.classList.add('hidden');
-            burgerIcon.classList.remove('fa-xmark');
-            burgerIcon.classList.add('fa-bars');
-          });
-        });
-      }
-
-      // 2. SET MINIMUM DATE FOR RESERVATION INPUT TO TODAY
-      const dateInput = document.getElementById('tanggal_kunjungan');
-      if (dateInput) {
-        const today = new Date().toISOString().split('T')[0];
-        dateInput.setAttribute('min', today);
-      }
-
-      // 3. FORM RESERVASI & WHATSAPP REDIRECTION ENGINE
-      const bookingForm = document.getElementById('booking-form');
-      const inputNama = document.getElementById('nama_instansi');
-      const inputTanggal = document.getElementById('tanggal_kunjungan');
-      const inputTamu = document.getElementById('jumlah_tamu');
-      
-      const errNama = document.getElementById('err-nama');
-      const errTanggal = document.getElementById('err-tanggal');
-      const errTamu = document.getElementById('err-tamu');
-      const formAlert = document.getElementById('form-alert');
-
-      // WhatsApp Engine Endpoint Config
-      const TARGET_PHONE = "6285640852101"; // Nomor WA Ibu Riyanti
-
-      bookingForm.addEventListener('submit', function(event) {
-        event.preventDefault();
-
-        // Reset state & error message displays
-        let isValid = true;
-        errNama.classList.add('hidden');
-        errTanggal.classList.add('hidden');
-        errTamu.classList.add('hidden');
-        formAlert.classList.add('hidden');
-        formAlert.className = 'hidden mb-6 p-4 rounded-xl text-sm font-medium transition-all';
-
-        // Read & Trim inputs
-        const namaValue = inputNama.value.trim();
-        const tanggalValue = inputTanggal.value;
-        const tamuValue = parseInt(inputTamu.value, 10);
-
-        // Validation Rule 1: Nama Instansi NOT_EMPTY
-        if (!namaValue) {
-          errNama.classList.remove('hidden');
-          isValid = false;
-        }
-
-        // Validation Rule 2: Tanggal NOT_EMPTY & MUST_BE_FUTURE_DATE
-        if (!tanggalValue) {
-          errTanggal.innerText = 'Rencana tanggal kunjungan wajib diisi.';
-          errTanggal.classList.remove('hidden');
-          isValid = false;
-        } else {
-          // Verify selected date isn't in past
-          const selectedDate = new Date(tanggalValue + 'T00:00:00');
-          const todayDate = new Date();
-          todayDate.setHours(0, 0, 0, 0);
-
-          if (selectedDate < todayDate) {
-            errTanggal.innerText = 'Tanggal kunjungan tidak boleh di masa lalu.';
-            errTanggal.classList.remove('hidden');
-            isValid = false;
-          }
-        }
-
-        // Validation Rule 3: Jumlah Tamu NOT_EMPTY & VALUE > 0
-        if (!tamuValue || isNaN(tamuValue) || tamuValue <= 0) {
-          errTamu.classList.remove('hidden');
-          isValid = false;
-        }
-
-        if (!isValid) {
-          // Display validation error banner
-          formAlert.innerText = 'Mohon lengkapi formulir dengan data yang valid sebelum melanjutkan.';
-          formAlert.classList.remove('hidden');
-          formAlert.classList.add('bg-red-100', 'text-red-800', 'border', 'border-red-200');
-          return;
-        }
-
-        // Date Parsing Logic Data (Locale "id-ID")
-        // Date Options Array: { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }
-        const dateObj = new Date(tanggalValue + 'T00:00:00');
-        const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
-        const tanggalKunjunganTerformat = dateObj.toLocaleDateString('id-ID', dateOptions);
-
-        // Concatenate string template
-        const rawMessage = `Halo Ibu Riyanti / Pengurus KWT Mekar Lestari, perkenalkan kami dari *${namaValue}*.\n\n` +
-          `Kami berencana mengajukan permohonan kunjungan eduwisata pada:\n` +
-          `- Hari/Tanggal: *${tanggalKunjunganTerformat}*\n` +
-          `- Estimasi Rombongan: *${tamuValue} Orang*\n\n` +
-          `Mohon informasi ketersediaan tempat serta konfirmasi lebih lanjut. Terima kasih banyak.`;
-
-        // URL Encode & Build Endpoint Target
-        const encodedMessage = encodeURIComponent(rawMessage);
-        const whatsappURL = `https://wa.me/${TARGET_PHONE}?text=${encodedMessage}`;
-
-        // Feedback Banner Success
-        formAlert.innerText = 'Menghubungkan ke WhatsApp Ibu Riyanti...';
-        formAlert.classList.remove('hidden');
-        formAlert.classList.add('bg-emerald-100', 'text-emerald-900', 'border', 'border-emerald-300');
-
-        // Redirect to WhatsApp endpoint in new tab
-        setTimeout(function() {
-          window.open(whatsappURL, '_blank');
-        }, 600);
-
-      });
-
-    });
-  </script>
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
 </body>
 </html>
